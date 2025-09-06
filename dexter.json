@@ -1,0 +1,10 @@
+{
+  "siteUrl": "https://example.com",
+  "users": [
+    {
+      "deviceId": "123456789",
+      "fullName": "Dexter",
+      "whatsapp": "94789958225"
+    }
+  ]
+}
